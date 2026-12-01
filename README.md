@@ -288,7 +288,7 @@ Here, **pvalue_upper_A>0.05**, so we do not detect any significant phylogenetic 
 
 ## Assessing the effect of biogeography on the phylogenetic signal in species interactions
 
-This can be done using biogeography-based permutations that only shuffle species occurring in the same areas. <a href="https://github.com/BPerezLamarque/Scripts/tree/master/Biogeography_interactions">See the complete tutorial here.</a> (citation: Ibos et al., 2026, in prep.) 
+This can be done using biogeography-based permutations that only shuffle species occurring in the same areas. <a href="https://github.com/BPerezLamarque/Scripts/tree/master/Biogeography_interactions">See the complete tutorial here.</a> (citation: Ibos et al., 2026, bioRxiv, https://doi.org/10.64898/2026.11.30.770173) 
 
 <br> <br>
 
