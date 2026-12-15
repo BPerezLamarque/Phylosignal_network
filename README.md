@@ -296,7 +296,7 @@ This can be done using biogeography-based permutations that only shuffle species
 
 ##  Using the PBLM approach
 
-Using the function `phylosignal_network` available in the R-package RPANDA (Morlon et al., 2016), but not in EVOLI, you can also apply the approach PBLM (Ives and Godfray, 2006) by specifying  `method="PBLM"`. However, given the very frequent false positives of this approach when testing for phylogenetic signals in species interactions (Perez-Lamarque et al. 2022), this is discouraged.
+Using the function `phylosignal_network` available <a href="https://github.com/BPerezLamarque/Phylosignal_network/blob/master/simulations/script/pblm.R">here</a>, you can also apply the approach PBLM (Ives and Godfray, 2006). However, given the very frequent false positives of this approach when testing for phylogenetic signals in species interactions (Perez-Lamarque et al. 2022), this is discouraged.
 
 
 
