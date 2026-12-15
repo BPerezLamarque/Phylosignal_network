@@ -30,7 +30,7 @@ This tutorial explains how to measure the phylogenetic signal in species interac
 # Installation:
 
 
-The functions are part of the R-package EVOLI:
+The functions are part of the <a href="https://github.com/BPerezLamarque/EVOLI">R-package EVOLI</a>:
 
 ```r
 
@@ -43,7 +43,7 @@ pak::pak("BPerezLamarque/EVOLI", dependencies = TRUE)
 
 ```
 
-They are also part of the <a href="https://github.com/hmorlon/PANDA">R-package RPANDA/a>.
+They are also part of the <a href="https://github.com/hmorlon/PANDA">R-package RPANDA</a>.
 
 <br> <br>
 
