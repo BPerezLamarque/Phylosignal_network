@@ -43,6 +43,7 @@ pak::pak("BPerezLamarque/EVOLI", dependencies = TRUE)
 
 ```
 
+They are also part of the <a href="https://github.com/hmorlon/PANDA">R-package RPANDA/a>.
 
 <br> <br>
 
